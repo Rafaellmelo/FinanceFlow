@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText android:id="@+id/etDescricao" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Descrição" />
+    <EditText android:id="@+id/etValor" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" android:hint="Valor" />
+    <EditText android:id="@+id/etData" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Data" android:focusable="false" />
+
+    <RadioGroup android:id="@+id/rgTipo" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RadioButton android:id="@+id/rbReceita" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Receita" />
+        <RadioButton android:id="@+id/rbDespesa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Despesa" />
+    </RadioGroup>
+
+    <Button android:id="@+id/btnSalvar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Salvar" />
+
+</LinearLayout>
